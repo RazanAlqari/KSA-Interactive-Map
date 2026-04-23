@@ -1,0 +1,107 @@
+*, body, html{
+	margin:0;
+	padding:0;
+	font:1em"open sana",sana-serif;	
+}
+body{
+	background-color:#FCF3CF;
+}
+
+.menu{
+	position:fixed;
+	z-index: 95;
+	box-shadow:lpx 3px 1px rgba{0,0,0,0,.5};
+	;
+	width:100%;
+	height:60px;
+	background-color:none;
+	color:;
+	/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#8c3310+27,8c3310+100,87675b+100,8c3310+101 */
+background: #8c3310; /* Old browsers */
+background: -moz-linear-gradient(top,  #8c3310 27%, #8c3310 100%, #87675b 100%, #8c3310 101%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top,  #8c3310 27%,#8c3310 100%,#87675b 100%,#8c3310 101%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom,  #8c3310 27%,#8c3310 100%,#87675b 100%,#8c3310 101%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#8c3310', endColorstr='#8c3310',GradientType=0 ); /* IE6-9 */
+}
+
+.menu #logo{
+       float:left;
+       height: 60px;
+       padding:0;
+       line-height:0;
+       font-size:1em ;	  
+}
+
+.menu >ul {
+	margin:0;
+	padding:0;
+	font:right;
+	list-style-type:none;
+}
+
+.menu >ul >li {
+	float:right;
+}
+
+.menu-item {
+	display: inline-block;
+	padding: 15px 8px;
+	height:30px;
+	line-height: 30px;
+	color:#zzz;
+}
+
+.menu-item:hover {
+	/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#ffff88+0,ffff88+100;Yellow+Flat+%231 */
+background: #ffff88; /* Old browsers */
+background: -moz-linear-gradient(top,  #ffff88 0%, #ffff88 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top,  #ffff88 0%,#ffff88 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom,  #ffff88 0%,#ffff88 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffff88', endColorstr='#ffff88',GradientType=0 ); /* IE6-9 */
+	
+}	
+
+.sub-content{
+	position:absolute;
+	top:60px;
+	overflow:hidden;
+	background-color:#858c80;
+	max-height:0;	
+}
+
+.sub-content a{
+	color:#off33;
+	text-decoration:none;
+}
+.sub-drop {
+	padding:0;	
+}
+.sup-drop ul{
+	width:100%;
+	padding:0;
+	margin:0;
+	list-style-type:none;
+	 
+}
+
+.sup-drop ul li a{
+	display: inline-block;
+	padding: 0px 20px;
+	
+}
+
+.sup-drop ul li a:hover {
+	background-color:#ff0055
+	
+}
+.menu-item:focus{
+	background-color:#ff0055;
+	
+}
+
+.menu ul li:hover .sub-content{
+	max-height:1200px;
+	transition:max-height 1s ease_in;
+	-moz-transition:max-height 1s ease_in;
+	-webkit-transition:max-height 1s ease_in;
+}
